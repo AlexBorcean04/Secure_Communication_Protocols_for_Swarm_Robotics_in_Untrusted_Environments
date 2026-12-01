@@ -209,6 +209,3 @@ generator, and a short live scenario (kinematic fallback).
    functionally identical, just slower.
 6. Software-rendering warnings (`/dev/dri/renderD128`, `kms_swrast`) are harmless CPU-render
    fallbacks; physics and control are unaffected.
-
-#   S e c u r e _ C o m m u n i c a t i o n _ P r o t o c o l s _ f o r _ S w a r m _ R o b o t i c s _ i n _ U n t r u s t e d _ E n v i r o n m e n t s  
- 
