@@ -1,0 +1,10 @@
+# Versions below are those verified on the thesis hardware (Python 3.12).
+# cryptography is REQUIRED (auth/secure modes, ECDH, Ed25519 votes).
+# The rest are only needed for config, the batch runner, and figure regen.
+
+cryptography==43.0.3   # AEAD/HMAC/HKDF/X25519/Ed25519  (>=41 works)
+PyYAML==6.0.2          # config.yaml loader
+matplotlib==3.9.2      # regenerate_figures.py
+numpy==2.1.1           # pulled in by matplotlib; not used directly
+pytest==8.3.3          # test suite (dev only)
+
